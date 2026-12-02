@@ -27,6 +27,15 @@ const motionStudies = [
   "Mobile spatial study",
 ];
 
+const applications = [
+  ['Progress & habit design', 'Progress rings, schedules and task cards make daily goals easy to follow.', 'Wellness apps, learning platforms and personal dashboards.'],
+  ['Content hierarchy', 'Clear categories and visual icons help people find relevant information quickly.', 'Community apps, member portals and resource libraries.'],
+  ['Product discovery', 'Search, category shortcuts and product cards help shoppers explore a catalogue.', 'Retail apps and ecommerce websites.'],
+  ['Purchase-flow design', 'Product options, quantity controls and a clear order summary guide a purchase.', 'Product pages, carts and checkout flows.'],
+  ['Visual storytelling', 'Strong imagery, bold type and layered screens give a product a distinct identity.', 'Fashion storefronts, campaign pages and product launches.'],
+];
+const motionSkills = ['Product reveals', 'Smooth transitions', 'Scroll storytelling', 'Visual hierarchy', 'Interaction feedback', 'Responsive composition', 'Editorial pacing', 'Dashboard clarity', 'Control interfaces', 'Reward feedback', 'Depth & layering'];
+
 export default function ArtGallery() {
   const scope = useRef(null);
 
@@ -59,8 +68,8 @@ export default function ArtGallery() {
     <section className="art-gallery" ref={scope}>
       <header className="art-gallery-head">
         <p>VISUAL ARCHIVE / INTERFACE &amp; MOTION</p>
-        <h2>Studies in form,<br/><em>rhythm and utility.</em></h2>
-        <span>Selected UI concepts and motion references, collected as a working visual archive.</span>
+        <h2>Design skills.<br/><em>Real applications.</em></h2>
+        <span>A visual guide to the interfaces and effects I can create for client apps and websites. These selected studies and references show the design approach, rather than shipped client work.</span>
       </header>
 
       <div className="gallery-section-label"><span>01</span><h3>Interface studies</h3><p>Five approaches to mobile product design.</p></div>
@@ -68,12 +77,12 @@ export default function ArtGallery() {
         {interfaceStudies.map((piece, index) => (
           <figure className={`interface-piece piece-${index + 1}`} key={piece.src}>
             <div><img src={piece.src} alt={`${piece.title} — ${piece.type}`} loading={index < 2 ? "eager" : "lazy"} /></div>
-            <figcaption><span>{piece.title}</span><span>{piece.type}</span></figcaption>
+            <figcaption><span className="art-capability-label">{piece.type}</span><h3>{applications[index][0]}</h3><p>{applications[index][1]}</p><p className="art-client-use"><strong>For your business</strong>{applications[index][2]}</p></figcaption>
           </figure>
         ))}
       </div>
 
-      <div className="gallery-section-label motion-label"><span>02</span><h3>Motion studies</h3><p>Hover or tap to explore each film.</p></div>
+      <div className="gallery-section-label motion-label"><span>02</span><h3>Motion & interaction</h3><p>Play a reference to explore the effect.</p></div>
       <div className="motion-grid">
         {motionStudies.map((title, index) => {
           const id = String(index + 1).padStart(2, "0");
@@ -94,13 +103,13 @@ export default function ArtGallery() {
                 />
                 <span>{id}</span>
               </div>
-              <figcaption>{title}</figcaption>
+              <figcaption><span className="art-capability-label">MOTION REFERENCE</span><h3>{motionSkills[index]}</h3><p>{title}. A reference for the type of visual treatment I can adapt to a client’s interface.</p></figcaption>
             </figure>
           );
         })}
       </div>
 
-      <footer className="art-gallery-foot"><span>END OF CURRENT EDIT</span><p>The archive keeps changing as the work does.</p></footer>
+      <footer className="art-gallery-foot"><div><span>DESIGN FOR YOUR PRODUCT</span><p>Have an interface in mind?</p></div><a className="pill dark" href="mailto:ihyaet@gmail.com">Discuss your app or website ↗</a></footer>
     </section>
   );
 }

@@ -60,8 +60,8 @@ export default function UIUXShowcase({ compact = false, artMode = false }) {
         <div className="ux-study-copy">
           <span className="ux-index">04 / MOBILE PRODUCT CONCEPT</span>
           <h3>Deepster</h3>
-          <p>A music-first social experience that moves naturally between discovery, short-form Snaps, conversations and playful rewards.</p>
-          <div className="ux-tags"><span>Product design</span><span>Interaction</span><span>Dark UI</span></div>
+          <p>A Figma concept for a social music app. People can discover music through short Snaps, start conversations and explore arcade rewards.</p>
+          <div className="ux-tags"><span>Discover music</span><span>Start conversations</span><span>Explore rewards</span></div>
         </div>
         <div className="deepster-stage">
           <span className="deepster-ring" aria-hidden="true" />
@@ -82,8 +82,8 @@ export default function UIUXShowcase({ compact = false, artMode = false }) {
         <div className="ux-study-copy">
           <span className="ux-index">05 / EDITORIAL COMMERCE CONCEPT</span>
           <h3>Atelier Archive</h3>
-          <p>A luxury fashion landing experience where restrained typography, generous space and tactile imagery make materials and silhouettes the main story.</p>
-          <div className="ux-tags"><span>Art direction</span><span>Commerce UX</span><span>Editorial system</span></div>
+          <p>A Figma concept for a fashion store. Shoppers can explore a capsule collection, compare products and prices, and learn about the materials behind each piece.</p>
+          <div className="ux-tags"><span>Browse collections</span><span>Compare products</span><span>Explore brand stories</span></div>
         </div>
         <figure className="atelier-board">
           <img src="/media/deepster-figma-board.png" alt="Full-page Figma design for an editorial fashion commerce experience" />

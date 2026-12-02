@@ -6,9 +6,9 @@ import "./PlaylootShowcase.css";
 gsap.registerPlugin(ScrollTrigger);
 
 const highlights = [
-  { value: "01", label: "Player experience", text: "Arcade discovery, missions, rewards, wallets and a playful daily-spin loop." },
-  { value: "02", label: "Product studio", text: "A single workspace for analytics, content controls, events and publishing." },
-  { value: "03", label: "Connected system", text: "A consumer product and an operating layer designed as one visual ecosystem." },
+  { value: "01", label: "Find & play games", text: "Players browse the arcade, choose a game and explore missions and daily rewards." },
+  { value: "02", label: "Manage the platform", text: "The management studio brings content, advertisements, events and publishing into one workspace." },
+  { value: "03", label: "Track player progress", text: "Player profiles bring together wallet information, statistics and rewards so progress is easy to find." },
 ];
 
 export default function PlaylootShowcase({ compact = false }) {

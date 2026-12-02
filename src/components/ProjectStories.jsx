@@ -31,24 +31,24 @@ const projects = [
     number: "02",
     label: "FASHION COMMERCE / WEB EXPERIENCE",
     title: "Anayra Fashion",
-    intro: "A calm, editorial storefront that lets the clothing lead—combining expressive collections with quick, familiar shopping flows.",
+    intro: "An online fashion store where shoppers browse collections, narrow down products and save or add their favourites to a bag.",
     video: "/media/anayra-fashion.mp4",
     poster: "/media/anayra-02.jpg",
     screenshots: ["/media/anayra-01.jpg", "/media/anayra-03.jpg"],
     captions: ["FEATURED PICKS / QUICK ADD", "COLLECTION / FILTERED DISCOVERY"],
-    features: ["Editorial collections", "Product filtering", "Wishlist & quick add"],
+    features: ["Browse clothing through curated collections", "Filter products to find relevant items", "Save favourites or quickly add items to a bag"],
   },
   {
     slug: "grofit",
     number: "03",
     label: "FITNESS COMPANION / MOBILE PRODUCT",
     title: "Grofit",
-    intro: "A focused training companion for moving from inspiration to action, with guided exercises, live workout states and social accountability.",
+    intro: "A fitness app that helps people follow exercises, track an active workout and train alongside a group.",
     video: "/media/grofit.mp4",
     poster: "/media/grofit-01.jpg",
     screenshots: ["/media/grofit-02.jpg", "/media/grofit-03.jpg"],
     captions: ["ACTIVE SESSION / REST TIMER", "TRAINING GROUPS / SHARED TASKS"],
-    features: ["Exercise guidance", "Workout timers", "Training groups"],
+    features: ["Follow exercise instructions during training", "Track workout and rest time in a session", "Coordinate shared tasks with training groups"],
   },
 ];
 
@@ -95,8 +95,9 @@ export default function ProjectStories({ compact = false }) {
           <div className="story-copy">
             <p className="story-kicker">{project.number} / {project.label}</p>
             <h3>{project.title}</h3>
+            <span className="case-label">What it does</span>
             <p className="story-intro">{project.intro}</p>
-            <p className="project-detail-label">Key features</p>
+            <p className="project-detail-label">What people can do</p>
             <ul>{project.features.map((feature) => <li key={feature}><strong>{feature}</strong></li>)}</ul>
             {project.url && <a className="story-live-link" href={project.url} target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a>}
           </div>
