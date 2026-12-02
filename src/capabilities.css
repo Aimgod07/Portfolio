@@ -4,4 +4,14 @@
 @media(max-width:1000px){.skill-visual-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.story-project{grid-template-columns:1fr}.motion-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.interface-piece>div{height:390px}.skill-filters button:last-child{margin-left:0}}
 @media(max-width:800px){.ux-study-copy{grid-template-columns:1fr}.ux-tags,.is-compact .ux-tags{grid-column:1}.art-gallery-head{grid-template-columns:1fr}.art-gallery-head>span{justify-self:start;max-width:60ch}.art-gallery-foot{flex-wrap:wrap}}
 @media(max-width:600px){.skill-visual-grid{grid-template-columns:1fr}.skill-tool{padding:22px}.skill-tool-top{margin-bottom:16px}.skill-tool p{max-width:none;font-size:16px}.skill-graphic{width:76px;height:76px}.skills-header h2{font-size:43px}.interface-mosaic,.motion-grid{grid-template-columns:1fr;gap:34px}.interface-piece>div{height:auto;aspect-ratio:4/5}.interface-piece figcaption p{font-size:16px}.art-gallery-head h2{font-size:44px}.art-gallery-head>span{font-size:16px}.gallery-section-label{grid-template-columns:36px 1fr;gap:5px}.gallery-section-label p{grid-column:2;font-size:14px}.art-gallery-foot .pill{margin-top:20px}.story-project{gap:25px}.ux-study-copy{gap:18px}.skill-filters button{padding:10px 13px;font-size:12px}.project-caption{flex-direction:column;gap:6px}.project-caption>span{text-align:left}}
+/* Keep the project footer below the complete media column, including captions
+   and expandable walkthroughs. Absolute positioning cannot reserve this space. */
+.project-stories .story-meta{position:static;inset:auto;grid-column:1/-1;width:100%;margin:0;padding-top:20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;line-height:1.6}
+.project-stories .story-project{row-gap:40px}
+.project-stories .story-stills figure{min-width:0;display:flex;flex-direction:column}
+.project-stories .story-stills img,.project-stories .story-stills video{display:block}
+.project-stories .story-stills figcaption{position:static;line-height:1.6;overflow-wrap:anywhere;margin:12px 0 0}
+.project-stories .aura-walkthroughs{padding-bottom:8px}
+.project-stories .aura-walkthroughs summary{line-height:1.6;padding:8px 0;cursor:pointer}
+@media(max-width:700px){.project-stories .story-project{row-gap:30px}.project-stories .story-meta{padding-top:16px}.project-stories .story-meta span:last-child{font-size:9px;letter-spacing:.7px}}
 @media(prefers-reduced-motion:reduce){.skill-symbol{animation:none}.skill-tool{transition:none}}

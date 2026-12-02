@@ -60,7 +60,7 @@ export default function ProjectStories({ compact = false }) {
     media.add("(prefers-reduced-motion: no-preference)", () => {
       const context = gsap.context(() => {
         gsap.utils.toArray(".story-project").forEach((project) => {
-          gsap.from(project.querySelectorAll(".story-copy > *, .story-meta"), {
+          gsap.from(project.querySelectorAll(".story-copy > *"), {
             y: 36,
             opacity: 0,
             stagger: 0.08,
